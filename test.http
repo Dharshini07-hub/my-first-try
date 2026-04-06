@@ -1,0 +1,16 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "username": "dharshini",
+  "email": "dharshini@example.com",
+  "password": "mypassword123"
+}
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "dharshini@example.com",
+  "password": "mypassword123"
+}
